@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-29",
+ "genere_le": "2026-11-30",
  "jeux": [
   {
    "id": "287f4720bf",
@@ -7,7 +7,7 @@
    "lot": "1 vélo Orbea personnalisé (8365€ max)",
    "valeur_max": 8365,
    "fin": "2026-12-01",
-   "jours_restants": 2,
+   "jours_restants": 1,
    "mecaniques": [
     "créatif avec vote",
     "créatif jury"
@@ -19,11 +19,11 @@
    "lien": "https://www.ledemondujeu.com/jeux-concours-orbea.com.html"
   },
   {
-   "id": "eaf581f052",
-   "organisateur": "entremont.com",
+   "id": "852bd152d4",
+   "organisateur": "fnac.com",
    "lot": "",
    "valeur_max": 0,
-   "fin": "2026-11-29",
+   "fin": "2026-11-30",
    "jours_restants": 0,
    "mecaniques": [
     "Instants Gagnants",
@@ -33,24 +33,25 @@
    "reponses": [],
    "departement": "",
    "frequence": "tous les jours",
-   "lien": "https://www.ledemondujeu.com/jeux-concours-entremont.com.html"
+   "lien": "https://jeu-concours.fnac.com/game/662e6a12-8f2c-4512-8568-ebc4542f0286?utm_source=agence-reflexemedia"
   },
   {
-   "id": "852bd152d4",
-   "organisateur": "fnac.com",
+   "id": "ab1a43d154",
+   "organisateur": "manomano.fr",
    "lot": "",
    "valeur_max": 0,
    "fin": "2026-11-30",
-   "jours_restants": 1,
+   "jours_restants": 0,
    "mecaniques": [
     "Instants Gagnants",
+    "Par email",
     "Fréquence quotidienne"
    ],
-   "principe": "Laissez vos coordonnées + Instants Gagnants. Vous pouvez jouer tous les jours.",
+   "principe": "Laissez vos coordonnées + Instants Gagnants. Vous pouvez jouer tous les jours. &#x26A0;&#xFE0F; Vous devez posséder un compte sur le site ManoMano et utiliser le même email.",
    "reponses": [],
    "departement": "",
    "frequence": "tous les jours",
-   "lien": "https://jeu-concours.fnac.com/game/662e6a12-8f2c-4512-8568-ebc4542f0286?utm_source=agence-reflexemedia"
+   "lien": "https://www.game-manomano.com/manomano-tapetaupe/0/E2aqY/?utm_source=agence-reflexemedia"
   }
  ]
 }

@@ -19,13 +19,13 @@ Bonjour. Chaque année, il y a des milliers de jeux concours en France. La grand
 
 Ça se termine le 1 décembre. Le règlement est en ligne, et le lien est dans la description.
 
-**2. entremont.com — 0 €**
+**2. fnac.com — 0 €**
 
 
 
-Ça se termine le 29 novembre. Le règlement est en ligne, et le lien est dans la description.
+Ça se termine le 30 novembre. Le règlement est en ligne, et le lien est dans la description.
 
-**3. fnac.com — 0 €**
+**3. manomano.fr — 0 €**
 
 
 
