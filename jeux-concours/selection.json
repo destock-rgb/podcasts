@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-30",
+ "genere_le": "2026-12-01",
  "jeux": [
   {
    "id": "287f4720bf",
@@ -7,7 +7,7 @@
    "lot": "1 vélo Orbea personnalisé (8365€ max)",
    "valeur_max": 8365,
    "fin": "2026-12-01",
-   "jours_restants": 1,
+   "jours_restants": 0,
    "mecaniques": [
     "créatif avec vote",
     "créatif jury"
@@ -19,39 +19,47 @@
    "lien": "https://www.ledemondujeu.com/jeux-concours-orbea.com.html"
   },
   {
-   "id": "852bd152d4",
-   "organisateur": "fnac.com",
+   "id": "ed7b3910f7",
+   "organisateur": "dunod",
    "lot": "",
    "valeur_max": 0,
-   "fin": "2026-11-30",
+   "fin": "2026-12-01",
    "jours_restants": 0,
    "mecaniques": [
-    "Instants Gagnants",
-    "Fréquence quotidienne"
+    "Tirage au sort",
+    "Instagram"
    ],
-   "principe": "Laissez vos coordonnées + Instants Gagnants. Vous pouvez jouer tous les jours.",
-   "reponses": [],
+   "principe": "Concours sur Instagram Suivez le compte + Aimez la publication + Partagez + 1 question",
+   "reponses": [
+    {
+     "n": 1,
+     "r": "149"
+    }
+   ],
    "departement": "",
-   "frequence": "tous les jours",
-   "lien": "https://jeu-concours.fnac.com/game/662e6a12-8f2c-4512-8568-ebc4542f0286?utm_source=agence-reflexemedia"
+   "frequence": "",
+   "lien": "https://www.ledemondujeu.com/jeux-concours-dunod.html"
   },
   {
-   "id": "ab1a43d154",
-   "organisateur": "manomano.fr",
+   "id": "e4c465e297",
+   "organisateur": "mafamillezen.com",
    "lot": "",
    "valeur_max": 0,
-   "fin": "2026-11-30",
+   "fin": "2026-12-01",
    "jours_restants": 0,
    "mecaniques": [
-    "Instants Gagnants",
-    "Par email",
-    "Fréquence quotidienne"
+    "Tirage au sort"
    ],
-   "principe": "Laissez vos coordonnées + Instants Gagnants. Vous pouvez jouer tous les jours. &#x26A0;&#xFE0F; Vous devez posséder un compte sur le site ManoMano et utiliser le même email.",
-   "reponses": [],
+   "principe": "Inscrivez-vous + 1 question",
+   "reponses": [
+    {
+     "n": 1,
+     "r": "Les hommes restent à la maison élever les enfants"
+    }
+   ],
    "departement": "",
-   "frequence": "tous les jours",
-   "lien": "https://www.game-manomano.com/manomano-tapetaupe/0/E2aqY/?utm_source=agence-reflexemedia"
+   "frequence": "",
+   "lien": "https://www.ledemondujeu.com/jeux-concours-mafamillezen.com.html"
   }
  ]
 }
