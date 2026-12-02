@@ -1,65 +1,75 @@
 {
- "genere_le": "2026-12-01",
+ "genere_le": "2026-12-02",
  "jeux": [
   {
-   "id": "287f4720bf",
-   "organisateur": "orbea.com",
-   "lot": "1 vélo Orbea personnalisé (8365€ max)",
-   "valeur_max": 8365,
-   "fin": "2026-12-01",
-   "jours_restants": 0,
+   "id": "6401223685",
+   "organisateur": "fransat.fr",
+   "lot": "1 TV Samsung 4K 55 pouces (1000€) 7 décodeurs TV 4K Fransat (149€) 3 cartes cadeaux Illicado de 100€ 3 barres de son (100€) 2 coffrets Smartbox (60€) 6 cartes cadeaux Illicado de 50€ 2 lots de 2 places de cinéma 4DX (42€",
+   "valeur_max": 1000,
+   "fin": "2026-12-24",
+   "jours_restants": 22,
    "mecaniques": [
-    "créatif avec vote",
-    "créatif jury"
+    "Tirage au sort",
+    "Instants Gagnants",
+    "Fréquence quotidienne",
+    "Calendrier de l'Avent"
    ],
-   "principe": "Laissez vos coordonnées + Customisez un vélo avec les outils du site. Le votes des internautes désignera les finalistes départagés par un jury.",
+   "principe": "Calendrier de l'Avent. Laissez vos coordonnées + Tirage au sort. Vous pouvez jouer tous les jours.",
    "reponses": [],
    "departement": "",
-   "frequence": "",
-   "lien": "https://www.ledemondujeu.com/jeux-concours-orbea.com.html"
+   "frequence": "tous les jours",
+   "lien": "https://ubishaker.com/fr/43/179544241433622/home?utm_source=agence-reflexemedia"
   },
   {
-   "id": "ed7b3910f7",
-   "organisateur": "dunod",
+   "id": "57285f4d91",
+   "organisateur": "speedy",
    "lot": "",
    "valeur_max": 0,
-   "fin": "2026-12-01",
+   "fin": "2026-12-02",
    "jours_restants": 0,
    "mecaniques": [
     "Tirage au sort",
     "Instagram"
    ],
-   "principe": "Concours sur Instagram Suivez le compte + Aimez la publication + Partagez + 1 question",
+   "principe": "Concours sur Instagram Suivez 2 comptes + Aimez la publication + 1 question personnelle",
    "reponses": [
     {
      "n": 1,
-     "r": "149"
+     "r": "Du 1er novembre au 31 mars"
     }
    ],
    "departement": "",
    "frequence": "",
-   "lien": "https://www.ledemondujeu.com/jeux-concours-dunod.html"
+   "lien": "https://www.instagram.com/speedyfrance/p/Df441WHl5YK/"
   },
   {
-   "id": "e4c465e297",
-   "organisateur": "mafamillezen.com",
+   "id": "8c3866cb2f",
+   "organisateur": "bdgest.com",
    "lot": "",
    "valeur_max": 0,
-   "fin": "2026-12-01",
+   "fin": "2026-12-02",
    "jours_restants": 0,
    "mecaniques": [
     "Tirage au sort"
    ],
-   "principe": "Inscrivez-vous + 1 question",
+   "principe": "Laissez vos coordonnées + 3 questions + 1 question subsidiaire",
    "reponses": [
     {
      "n": 1,
-     "r": "Les hommes restent à la maison élever les enfants"
+     "r": "Les humains et les Orcs"
+    },
+    {
+     "n": 2,
+     "r": "Les Vangols"
+    },
+    {
+     "n": 3,
+     "r": "Tara Estimation> entre 2900 et 3500 participants [chiffre basé sur 241 estimations gagnantes]"
     }
    ],
    "departement": "",
    "frequence": "",
-   "lien": "https://www.ledemondujeu.com/jeux-concours-mafamillezen.com.html"
+   "lien": "https://www.ledemondujeu.com/jeux-concours-bdgest.com.html"
   }
  ]
 }
