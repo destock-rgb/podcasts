@@ -19,21 +19,21 @@ Bonjour. Chaque année, il y a des milliers de jeux concours en France. La grand
 
 Ça se termine le 24 décembre. Le règlement est en ligne, et le lien est dans la description.
 
-**2. speedy — 0 €**
+**2. grandfrais — 0 €**
 
 
 
-Ça se termine le 2 décembre. Le règlement est en ligne, et le lien est dans la description.
+Ça se termine le 3 décembre. Le règlement est en ligne, et le lien est dans la description.
 
-Et pour ceux qui ont une question à laquelle il faut répondre : les réponses sont déjà connues — question 1 : Du 1er novembre au 31 mars.
+Et pour ceux qui ont une question à laquelle il faut répondre : les réponses sont déjà connues — question 1 : cailles farcies aux champignons et à la crème.
 
-**3. bdgest.com — 0 €**
+**3. mafamillezen.com — 0 €**
 
 
 
-Ça se termine le 2 décembre. Le règlement est en ligne, et le lien est dans la description.
+Ça se termine le 3 décembre. Le règlement est en ligne, et le lien est dans la description.
 
-Et pour ceux qui ont une question à laquelle il faut répondre : les réponses sont déjà connues — question 1 : Les humains et les Orcs ; question 2 : Les Vangols ; question 3 : Tara Estimation> entre 2900 et 3500 participants [chiffre basé sur 241 estimations gagnantes].
+Et pour ceux qui ont une question à laquelle il faut répondre : les réponses sont déjà connues — question 1 : Les résistants de la Cité Bleue.
 
 Et puis, il y a ceux qu'on rejoue tous les jours. C'est là que le calcul devient intéressant : un jeu à 500 euros qu'on peut tenter chaque jour de la semaine vaut souvent mieux qu'un tirage unique à 200 euros. C'est tout l'objet de notre tableau de suivi : il trie par valeur réelle et par échéance, et il vous dit ce que vous n'avez pas encore tenté.
 

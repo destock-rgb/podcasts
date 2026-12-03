@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-02",
+ "genere_le": "2026-12-03",
  "jeux": [
   {
    "id": "6401223685",
@@ -7,7 +7,7 @@
    "lot": "1 TV Samsung 4K 55 pouces (1000€) 7 décodeurs TV 4K Fransat (149€) 3 cartes cadeaux Illicado de 100€ 3 barres de son (100€) 2 coffrets Smartbox (60€) 6 cartes cadeaux Illicado de 50€ 2 lots de 2 places de cinéma 4DX (42€",
    "valeur_max": 1000,
    "fin": "2026-12-24",
-   "jours_restants": 22,
+   "jours_restants": 21,
    "mecaniques": [
     "Tirage au sort",
     "Instants Gagnants",
@@ -21,55 +21,47 @@
    "lien": "https://ubishaker.com/fr/43/179544241433622/home?utm_source=agence-reflexemedia"
   },
   {
-   "id": "57285f4d91",
-   "organisateur": "speedy",
+   "id": "a58f2819f1",
+   "organisateur": "grandfrais",
    "lot": "",
    "valeur_max": 0,
-   "fin": "2026-12-02",
+   "fin": "2026-12-03",
    "jours_restants": 0,
    "mecaniques": [
     "Tirage au sort",
     "Instagram"
    ],
-   "principe": "Concours sur Instagram Suivez 2 comptes + Aimez la publication + 1 question personnelle",
+   "principe": "Concours sur Instagram Suivez le compte + Taguez 2 ami(e)s + 1 question",
    "reponses": [
     {
      "n": 1,
-     "r": "Du 1er novembre au 31 mars"
+     "r": "cailles farcies aux champignons et à la crème"
     }
    ],
    "departement": "",
    "frequence": "",
-   "lien": "https://www.instagram.com/speedyfrance/p/Df441WHl5YK/"
+   "lien": "https://www.instagram.com/grandfrais/reel/DgPF-3ZhIQS/"
   },
   {
-   "id": "8c3866cb2f",
-   "organisateur": "bdgest.com",
+   "id": "bc55c16a53",
+   "organisateur": "mafamillezen.com",
    "lot": "",
    "valeur_max": 0,
-   "fin": "2026-12-02",
+   "fin": "2026-12-03",
    "jours_restants": 0,
    "mecaniques": [
     "Tirage au sort"
    ],
-   "principe": "Laissez vos coordonnées + 3 questions + 1 question subsidiaire",
+   "principe": "Inscrivez-vous + 1 question",
    "reponses": [
     {
      "n": 1,
-     "r": "Les humains et les Orcs"
-    },
-    {
-     "n": 2,
-     "r": "Les Vangols"
-    },
-    {
-     "n": 3,
-     "r": "Tara Estimation> entre 2900 et 3500 participants [chiffre basé sur 241 estimations gagnantes]"
+     "r": "Les résistants de la Cité Bleue"
     }
    ],
    "departement": "",
    "frequence": "",
-   "lien": "https://www.ledemondujeu.com/jeux-concours-bdgest.com.html"
+   "lien": "https://www.ledemondujeu.com/jeux-concours-mafamillezen.com.html"
   }
  ]
 }
