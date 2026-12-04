@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-03",
+ "genere_le": "2026-12-04",
  "jeux": [
   {
    "id": "6401223685",
@@ -7,7 +7,7 @@
    "lot": "1 TV Samsung 4K 55 pouces (1000€) 7 décodeurs TV 4K Fransat (149€) 3 cartes cadeaux Illicado de 100€ 3 barres de son (100€) 2 coffrets Smartbox (60€) 6 cartes cadeaux Illicado de 50€ 2 lots de 2 places de cinéma 4DX (42€",
    "valeur_max": 1000,
    "fin": "2026-12-24",
-   "jours_restants": 21,
+   "jours_restants": 20,
    "mecaniques": [
     "Tirage au sort",
     "Instants Gagnants",
@@ -21,47 +21,40 @@
    "lien": "https://ubishaker.com/fr/43/179544241433622/home?utm_source=agence-reflexemedia"
   },
   {
-   "id": "a58f2819f1",
-   "organisateur": "grandfrais",
+   "id": "7d6a612009",
+   "organisateur": "andre",
    "lot": "",
    "valeur_max": 0,
-   "fin": "2026-12-03",
-   "jours_restants": 0,
+   "fin": "2026-12-06",
+   "jours_restants": 2,
    "mecaniques": [
     "Tirage au sort",
-    "Instagram"
+    "Fréquence quotidienne",
+    "Instagram",
+    "Calendrier de l'Avent"
    ],
-   "principe": "Concours sur Instagram Suivez le compte + Taguez 2 ami(e)s + 1 question",
-   "reponses": [
-    {
-     "n": 1,
-     "r": "cailles farcies aux champignons et à la crème"
-    }
-   ],
+   "principe": "Concours sur Instagram Suivez 2 comptes + Aimez la publication + Taguez 2 ami(e)s",
+   "reponses": [],
    "departement": "",
    "frequence": "",
-   "lien": "https://www.instagram.com/grandfrais/reel/DgPF-3ZhIQS/"
+   "lien": "https://www.instagram.com/andrechaussures/p/DgdDauCqA-I/"
   },
   {
-   "id": "bc55c16a53",
-   "organisateur": "mafamillezen.com",
+   "id": "9a54e35343",
+   "organisateur": "livredepoche.com",
    "lot": "",
    "valeur_max": 0,
-   "fin": "2026-12-03",
-   "jours_restants": 0,
+   "fin": "2026-12-07",
+   "jours_restants": 3,
    "mecaniques": [
-    "Tirage au sort"
+    "Instants Gagnants",
+    "Fréquence quotidienne"
    ],
-   "principe": "Inscrivez-vous + 1 question",
-   "reponses": [
-    {
-     "n": 1,
-     "r": "Les résistants de la Cité Bleue"
-    }
-   ],
+   "principe": "Laissez vos coordonnées + Instants Gagnants. Vous pouvez jouer tous les jours.",
+   "reponses": [],
    "departement": "",
-   "frequence": "",
-   "lien": "https://www.ledemondujeu.com/jeux-concours-mafamillezen.com.html"
+   "frequence": "tous les jours",
+   "lien": "https://www.ledemondujeu.com/jeux-concours-livredepoche.com.html"
   }
  ]
 }
