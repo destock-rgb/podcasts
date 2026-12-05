@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-04",
+ "genere_le": "2026-12-05",
  "jeux": [
   {
    "id": "6401223685",
@@ -7,7 +7,7 @@
    "lot": "1 TV Samsung 4K 55 pouces (1000€) 7 décodeurs TV 4K Fransat (149€) 3 cartes cadeaux Illicado de 100€ 3 barres de son (100€) 2 coffrets Smartbox (60€) 6 cartes cadeaux Illicado de 50€ 2 lots de 2 places de cinéma 4DX (42€",
    "valeur_max": 1000,
    "fin": "2026-12-24",
-   "jours_restants": 20,
+   "jours_restants": 19,
    "mecaniques": [
     "Tirage au sort",
     "Instants Gagnants",
@@ -26,7 +26,7 @@
    "lot": "",
    "valeur_max": 0,
    "fin": "2026-12-06",
-   "jours_restants": 2,
+   "jours_restants": 1,
    "mecaniques": [
     "Tirage au sort",
     "Fréquence quotidienne",
@@ -45,7 +45,7 @@
    "lot": "",
    "valeur_max": 0,
    "fin": "2026-12-07",
-   "jours_restants": 3,
+   "jours_restants": 2,
    "mecaniques": [
     "Instants Gagnants",
     "Fréquence quotidienne"
