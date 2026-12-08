@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-07",
+ "genere_le": "2026-12-08",
  "jeux": [
   {
    "id": "6401223685",
@@ -7,7 +7,7 @@
    "lot": "1 TV Samsung 4K 55 pouces (1000€) 7 décodeurs TV 4K Fransat (149€) 3 cartes cadeaux Illicado de 100€ 3 barres de son (100€) 2 coffrets Smartbox (60€) 6 cartes cadeaux Illicado de 50€ 2 lots de 2 places de cinéma 4DX (42€",
    "valeur_max": 1000,
    "fin": "2026-12-24",
-   "jours_restants": 17,
+   "jours_restants": 16,
    "mecaniques": [
     "Tirage au sort",
     "Instants Gagnants",
@@ -21,43 +21,47 @@
    "lien": "https://ubishaker.com/fr/43/179544241433622/home?utm_source=agence-reflexemedia"
   },
   {
-   "id": "9a54e35343",
-   "organisateur": "livredepoche.com",
+   "id": "9dd5e09f3d",
+   "organisateur": "ryobitools",
    "lot": "",
    "valeur_max": 0,
-   "fin": "2026-12-07",
-   "jours_restants": 0,
-   "mecaniques": [
-    "Instants Gagnants",
-    "Fréquence quotidienne"
-   ],
-   "principe": "Laissez vos coordonnées + Instants Gagnants. Vous pouvez jouer tous les jours.",
-   "reponses": [],
-   "departement": "",
-   "frequence": "tous les jours",
-   "lien": "https://www.ledemondujeu.com/jeux-concours-livredepoche.com.html"
-  },
-  {
-   "id": "e705b7cfd1",
-   "organisateur": "leclercvoyages",
-   "lot": "",
-   "valeur_max": 0,
-   "fin": "2026-12-07",
+   "fin": "2026-12-08",
    "jours_restants": 0,
    "mecaniques": [
     "Tirage au sort",
     "Instagram"
    ],
-   "principe": "Concours sur Instagram Suivez le compte + Aimez la publication + 1 question",
+   "principe": "Concours sur Instagram Suivez le compte + Aimez la publication + Taguez 2 ami(e)s + 1 question",
    "reponses": [
     {
      "n": 1,
-     "r": "Strasbourg"
+     "r": "une perceuse-visseuse"
     }
    ],
    "departement": "",
    "frequence": "",
-   "lien": "https://www.instagram.com/voyagesleclerc/p/DgcKQ2jFV36/"
+   "lien": "https://www.instagram.com/ryobitoolsfr/p/DgfiEImNHbp/"
+  },
+  {
+   "id": "81be2b7220",
+   "organisateur": "lepopulaire.fr",
+   "lot": "",
+   "valeur_max": 0,
+   "fin": "2026-12-08",
+   "jours_restants": 0,
+   "mecaniques": [
+    "Tirage au sort"
+   ],
+   "principe": "Inscrivez-vous + 1 question.",
+   "reponses": [
+    {
+     "n": 1,
+     "r": "Cerrone"
+    }
+   ],
+   "departement": "",
+   "frequence": "",
+   "lien": "https://www.ledemondujeu.com/jeux-concours-lepopulaire.fr.html"
   }
  ]
 }
