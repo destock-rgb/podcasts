@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-11",
+ "genere_le": "2026-12-12",
  "jeux": [
   {
    "id": "6401223685",
@@ -7,7 +7,7 @@
    "lot": "1 TV Samsung 4K 55 pouces (1000€) 7 décodeurs TV 4K Fransat (149€) 3 cartes cadeaux Illicado de 100€ 3 barres de son (100€) 2 coffrets Smartbox (60€) 6 cartes cadeaux Illicado de 50€ 2 lots de 2 places de cinéma 4DX (42€",
    "valeur_max": 1000,
    "fin": "2026-12-24",
-   "jours_restants": 13,
+   "jours_restants": 12,
    "mecaniques": [
     "Tirage au sort",
     "Instants Gagnants",
@@ -26,7 +26,7 @@
    "lot": "1 séjour d'une semaine pour 4 personnes en 2027 dans l'un des 3 campings Sunêlia au choix (1000€)",
    "valeur_max": 1000,
    "fin": "2026-12-20",
-   "jours_restants": 9,
+   "jours_restants": 8,
    "mecaniques": [
     "créatif jury",
     "Facebook"
@@ -38,29 +38,12 @@
    "lien": "https://www.ledemondujeu.com/jeux-concours-sunelia.html"
   },
   {
-   "id": "b0f7e5db25",
-   "organisateur": "leroymerlin.fr",
-   "lot": "",
-   "valeur_max": 0,
-   "fin": "2026-12-11",
-   "jours_restants": 0,
-   "mecaniques": [
-    "Tirage au sort",
-    "Fréquence quotidienne"
-   ],
-   "principe": "Inscrivez-vous + 1 question chaque jour",
-   "reponses": [],
-   "departement": "",
-   "frequence": "",
-   "lien": "https://www.ledemondujeu.com/jeux-concours-leroymerlin.fr.html"
-  },
-  {
    "id": "d48d0a82fd",
    "organisateur": "gazdebordeaux.fr",
    "lot": "",
    "valeur_max": 0,
    "fin": "2026-12-12",
-   "jours_restants": 1,
+   "jours_restants": 0,
    "mecaniques": [
     "Tirage au sort",
     "Fréquence quotidienne",
@@ -71,6 +54,23 @@
    "departement": "",
    "frequence": "tous les jours",
    "lien": "https://www.ledemondujeu.com/jeux-concours-gazdebordeaux.fr.html"
+  },
+  {
+   "id": "74c85fa96e",
+   "organisateur": "darty.fr",
+   "lot": "",
+   "valeur_max": 0,
+   "fin": "2026-12-13",
+   "jours_restants": 1,
+   "mecaniques": [
+    "Instants Gagnants",
+    "Fréquence quotidienne"
+   ],
+   "principe": "Swipez pour choisir vos produits + Laissez vos coordonnées + Instants gagnants. Vous pouvez jouer tous les jours.",
+   "reponses": [],
+   "departement": "",
+   "frequence": "tous les jours",
+   "lien": "https://jeu-concours-darty.fr/game/95d7a11d-aa16-4a4c-983c-dcedde78e5a3"
   }
  ]
 }
