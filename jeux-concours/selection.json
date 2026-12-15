@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-14",
+ "genere_le": "2026-12-15",
  "jeux": [
   {
    "id": "6401223685",
@@ -7,7 +7,7 @@
    "lot": "1 TV Samsung 4K 55 pouces (1000€) 7 décodeurs TV 4K Fransat (149€) 3 cartes cadeaux Illicado de 100€ 3 barres de son (100€) 2 coffrets Smartbox (60€) 6 cartes cadeaux Illicado de 50€ 2 lots de 2 places de cinéma 4DX (42€",
    "valeur_max": 1000,
    "fin": "2026-12-24",
-   "jours_restants": 10,
+   "jours_restants": 9,
    "mecaniques": [
     "Tirage au sort",
     "Instants Gagnants",
@@ -26,7 +26,7 @@
    "lot": "1 séjour d'une semaine pour 4 personnes en 2027 dans l'un des 3 campings Sunêlia au choix (1000€)",
    "valeur_max": 1000,
    "fin": "2026-12-20",
-   "jours_restants": 6,
+   "jours_restants": 5,
    "mecaniques": [
     "créatif jury",
     "Facebook"
@@ -38,29 +38,12 @@
    "lien": "https://www.ledemondujeu.com/jeux-concours-sunelia.html"
   },
   {
-   "id": "4469f3762d",
-   "organisateur": "darty.fr",
-   "lot": "",
-   "valeur_max": 0,
-   "fin": "2026-12-14",
-   "jours_restants": 0,
-   "mecaniques": [
-    "Instants Gagnants",
-    "Fréquence quotidienne"
-   ],
-   "principe": "Swipez pour choisir vos produits + Laissez vos coordonnées + Instants gagnants. Vous pouvez jouer tous les jours.",
-   "reponses": [],
-   "departement": "",
-   "frequence": "tous les jours",
-   "lien": "https://jeu-concours-darty.fr/game/95d7a11d-aa16-4a4c-983c-dcedde78e5a3"
-  },
-  {
    "id": "404327b7b3",
    "organisateur": "fnac.com",
    "lot": "",
    "valeur_max": 0,
    "fin": "2026-12-15",
-   "jours_restants": 1,
+   "jours_restants": 0,
    "mecaniques": [
     "Tirage au sort",
     "Instants Gagnants",
@@ -72,6 +55,24 @@
    "departement": "",
    "frequence": "tous les jours",
    "lien": "https://www.ledemondujeu.com/jeux-concours-fnac.com.html"
+  },
+  {
+   "id": "b3595fbf02",
+   "organisateur": "sanmarco.fr",
+   "lot": "",
+   "valeur_max": 0,
+   "fin": "2026-12-15",
+   "jours_restants": 0,
+   "mecaniques": [
+    "Tirage au sort",
+    "Instants Gagnants",
+    "Fréquence quotidienne"
+   ],
+   "principe": "Laissez vos coordonnées + 12 questions personnelles + Tirage au sort + Instants Gagnants. Vous pouvez jouer tous les jours.",
+   "reponses": [],
+   "departement": "",
+   "frequence": "tous les jours",
+   "lien": "https://story.tl/capsule-sanmarco?utm_source=agence-reflexemedia"
   }
  ]
 }

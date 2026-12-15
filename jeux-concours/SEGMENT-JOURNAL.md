@@ -25,13 +25,13 @@ Bonjour. Chaque année, il y a des milliers de jeux concours en France. La grand
 
 Ça se termine le 20 décembre. Le règlement est en ligne, et le lien est dans la description.
 
-**3. darty.fr — 0 €**
+**3. fnac.com — 0 €**
 
 
 
-Ça se termine le 14 décembre. Le règlement est en ligne, et le lien est dans la description.
+Ça se termine le 15 décembre. Le règlement est en ligne, et le lien est dans la description.
 
-**4. fnac.com — 0 €**
+**4. sanmarco.fr — 0 €**
 
 
 
