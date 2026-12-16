@@ -25,17 +25,17 @@ Bonjour. Chaque année, il y a des milliers de jeux concours en France. La grand
 
 Ça se termine le 20 décembre. Le règlement est en ligne, et le lien est dans la description.
 
-**3. fnac.com — 0 €**
+**3. picard.fr — 0 €**
 
 
 
-Ça se termine le 15 décembre. Le règlement est en ligne, et le lien est dans la description.
+Ça se termine le 16 décembre. Le règlement est en ligne, et le lien est dans la description.
 
-**4. sanmarco.fr — 0 €**
+**4. orange.fr — 0 €**
 
 
 
-Ça se termine le 15 décembre. Le règlement est en ligne, et le lien est dans la description.
+Ça se termine le 16 décembre. Le règlement est en ligne, et le lien est dans la description.
 
 Et puis, il y a ceux qu'on rejoue tous les jours. C'est là que le calcul devient intéressant : un jeu à 500 euros qu'on peut tenter chaque jour de la semaine vaut souvent mieux qu'un tirage unique à 200 euros. C'est tout l'objet de notre tableau de suivi : il trie par valeur réelle et par échéance, et il vous dit ce que vous n'avez pas encore tenté.
 
