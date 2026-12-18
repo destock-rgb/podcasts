@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-17",
+ "genere_le": "2026-12-18",
  "jeux": [
   {
    "id": "6401223685",
@@ -7,7 +7,7 @@
    "lot": "1 TV Samsung 4K 55 pouces (1000€) 7 décodeurs TV 4K Fransat (149€) 3 cartes cadeaux Illicado de 100€ 3 barres de son (100€) 2 coffrets Smartbox (60€) 6 cartes cadeaux Illicado de 50€ 2 lots de 2 places de cinéma 4DX (42€",
    "valeur_max": 1000,
    "fin": "2026-12-24",
-   "jours_restants": 7,
+   "jours_restants": 6,
    "mecaniques": [
     "Tirage au sort",
     "Instants Gagnants",
@@ -26,7 +26,7 @@
    "lot": "1 séjour d'une semaine pour 4 personnes en 2027 dans l'un des 3 campings Sunêlia au choix (1000€)",
    "valeur_max": 1000,
    "fin": "2026-12-20",
-   "jours_restants": 3,
+   "jours_restants": 2,
    "mecaniques": [
     "créatif jury",
     "Facebook"
@@ -38,43 +38,38 @@
    "lien": "https://www.ledemondujeu.com/jeux-concours-sunelia.html"
   },
   {
-   "id": "b718fd930e",
-   "organisateur": "campasun",
+   "id": "c49e9bec3d",
+   "organisateur": "lahalle.com",
    "lot": "",
    "valeur_max": 0,
-   "fin": "2026-12-17",
-   "jours_restants": 0,
+   "fin": "2026-12-20",
+   "jours_restants": 2,
    "mecaniques": [
-    "Tirage au sort",
-    "Fréquence quotidienne",
-    "Instagram"
+    "Instants Gagnants",
+    "Fréquence quotidienne"
    ],
-   "principe": "Concours sur Instagram Suivez 2 comptes + Aimez la publication + Partagez + Taguez 2 ami(e)s",
+   "principe": "Laissez vos coordonnées + Instants Gagnants. Vous pouvez jouer tous les jours.",
    "reponses": [],
    "departement": "",
-   "frequence": "",
-   "lien": "https://www.instagram.com/campasun_campings/p/DgzkkrCl3OU/"
+   "frequence": "tous les jours",
+   "lien": "https://www.ledemondujeu.com/jeux-concours-lahalle.com.html"
   },
   {
-   "id": "7b5cf0a009",
-   "organisateur": "mafamillezen.com",
+   "id": "5366f5a169",
+   "organisateur": "label-calix.fr",
    "lot": "",
    "valeur_max": 0,
-   "fin": "2026-12-17",
-   "jours_restants": 0,
+   "fin": "2026-12-20",
+   "jours_restants": 2,
    "mecaniques": [
-    "Tirage au sort"
+    "Instants Gagnants",
+    "Fréquence quotidienne"
    ],
-   "principe": "Inscrivez-vous + 1 question",
-   "reponses": [
-    {
-     "n": 1,
-     "r": "Linda veut du poulet"
-    }
-   ],
+   "principe": "Laissez vos coordonnées + Instants Gagnants. Vous pouvez jouer tous les jours.",
+   "reponses": [],
    "departement": "",
-   "frequence": "",
-   "lien": "https://www.ledemondujeu.com/jeux-concours-mafamillezen.com.html"
+   "frequence": "tous les jours",
+   "lien": "https://www.ledemondujeu.com/jeux-concours-label-calix.fr.html"
   }
  ]
 }
