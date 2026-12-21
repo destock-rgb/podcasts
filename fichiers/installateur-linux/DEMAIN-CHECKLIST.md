@@ -1,0 +1,51 @@
+# Demain — la checklist en une page
+
+## La veille (aujourd'hui, 5 minutes)
+- [ ] **Renouveler les clés** → `fichiers/installateur-linux/ROTATION-CLES.md` ✓
+      (Ollama Cloud + OpenRouter + GitHub ✓ — les anciennes sont compromisees ✓)
+- [ ] Brancher une **clé USB ou disque externe** (8 Go mini ✓)
+
+## Demain, étape par étape
+
+### 1. Sauvegarder (20 min) ⚠️ AVANT TOUT
+- [ ] Télécharger `sicharge-double-clic.cmd` et `sauvegarde-windows-7.ps1` ✓
+- [ ] Les mettre sur la clé USB ✓
+- [ ] Double-cliquer `sauvegarde-double-clic.cmd` ✓ → choisir la clé ✓ → laisser tourner ✓
+- [ ] **Vérifier** : ouvrir quelques fichiers depuis la clé ✓ · lire `rapport-sauvegarde.txt` ✓
+- [ ] ⚠️ **Si le rapport montre 0 fichier → ne pas lancer l'installation** ✓
+
+### 2. Installer Mint sur le disque (30 min)
+- [ ] Démarrer sur la clé USB ✓ (F12 au démarrage ✓)
+- [ ] *Install to Disk* → **effacer le disque** ✓ (⚠️ W7 disparaît ✓)
+- [ ] Mot de passe, nom d'utilisateur ✓ · ne pas chiffrer le disque ✓ (plus simple ✓)
+- [ ] Redémarrer sans la clé ✓
+
+### 3. Les réglages qui comptent (10 min)
+- [ ] *Paramètres → Accessibilité → Texte grand* ✓
+- [ ] *Paramètres → Affichage → Échelle* → **175 %** ✓
+- [ ] *Paramètres → Son* → vérifier micro ✓
+
+### 4. Installer Hermes (25 min)
+- [ ] Ouvrir un terminal (`Ctrl+Alt+T`) ✓
+- [ ] Coller la commande :
+```
+curl -fsSL https://destock-rgb.github.io/podcasts/fichiers/installateur-linux/installer-hermes-linux-v2.sh | bash
+```
+- [ ] À l'invite : **coller la nouvelle clé Ollama Cloud** ✓ (elle reste sur ce poste ✓)
+- [ ] Attendre la fin ✓ (~20 min, le modèle se télécharge ✓)
+
+### 5. Vérifier (5 min)
+- [ ] `curl -s http://127.0.0.1:8765 | head -3` ✓
+- [ ] `systemctl --user status hermes-webui` ✓
+- [ ] `ollama list` ✓
+- [ ] Dans l'interface : **« Bonjour »** ✓
+- [ ] **Couper le Wi-Fi** → il doit répondre quand même ✓✓ (le test le plus important ✓)
+
+### 6. Si quelque chose coince
+| Symptôme | Solution |
+|---|---|
+| Page blanche / 401 | le fournisseur doit être `ollama-cloud` ✓ (l'installeur le corrige ✓) |
+| Aucun son | `hermes pm install edge-tts` ✓ |
+| `hermes: command not found` | `source ~/.bashrc` ✓ |
+| Le WebUI ne démarre pas | `journalctl --user -u hermes-webui -f` ✓ |
+| L'interface est lente | ouvrez une **session neuve** ✓ (le contexte rejoué coûte cher ✓) |
