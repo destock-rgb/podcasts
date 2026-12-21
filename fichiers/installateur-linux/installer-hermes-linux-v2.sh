@@ -30,10 +30,10 @@ BASE_URL="${HERMES_BASE_URL:-https://destock-rgb.github.io/podcasts}"
 SURL="$BASE_URL/fichiers/installateur-linux"
 
 G="\033[32m"; R="\033[31m"; J="\033[33m"; N="\033[0m"
-ok(){  echo -e "${G}  [OK]${N} $*"; }
-err(){ echo -e "${R}  [ERREUR]${N} $*"; }
-avert(){echo -e "${J}  [ATTENTION]${N} $*"; }
-info(){echo -e "  $*"; }
+ok() {  echo -e "${G}  [OK]${N} $*"; }
+err() { echo -e "${R}  [ERREUR]${N} $*"; }
+avert() {echo -e "${J}  [ATTENTION]${N} $*"; }
+info() {echo -e "  $*"; }
 
 echo "=============================================================="
 echo "  Hermes Agent — installation Linux"
