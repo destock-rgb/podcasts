@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-20",
+ "genere_le": "2026-12-21",
  "jeux": [
   {
    "id": "6401223685",
@@ -7,7 +7,7 @@
    "lot": "1 TV Samsung 4K 55 pouces (1000€) 7 décodeurs TV 4K Fransat (149€) 3 cartes cadeaux Illicado de 100€ 3 barres de son (100€) 2 coffrets Smartbox (60€) 6 cartes cadeaux Illicado de 50€ 2 lots de 2 places de cinéma 4DX (42€",
    "valeur_max": 1000,
    "fin": "2026-12-24",
-   "jours_restants": 4,
+   "jours_restants": 3,
    "mecaniques": [
     "Tirage au sort",
     "Instants Gagnants",
@@ -21,55 +21,39 @@
    "lien": "https://ubishaker.com/fr/43/179544241433622/home?utm_source=agence-reflexemedia"
   },
   {
-   "id": "868a2992a0",
-   "organisateur": "sunelia",
-   "lot": "1 séjour d'une semaine pour 4 personnes en 2027 dans l'un des 3 campings Sunêlia au choix (1000€)",
-   "valeur_max": 1000,
-   "fin": "2026-12-20",
+   "id": "8dc5d2455a",
+   "organisateur": "topachat.com",
+   "lot": "",
+   "valeur_max": 0,
+   "fin": "2026-12-21",
    "jours_restants": 0,
    "mecaniques": [
-    "créatif jury",
-    "Facebook"
+    "Tirage au sort",
+    "Fréquence quotidienne"
    ],
-   "principe": "Concours sur Facebook Envoyez par mail ou message privé votre dessin sur le thème \"les vacances de rêve du Père Noël\". Un jury désignera le(s) gagnant(s)",
+   "principe": "Commentez la publication du lot sur les réseaux sociaux proposés. Participez sur chaque réseau social pour augmenter vos chances d'être tiré au sort. &#x26A0;&#xFE0F; Le concours est mis en quotidien ",
    "reponses": [],
    "departement": "",
    "frequence": "",
-   "lien": "https://www.ledemondujeu.com/jeux-concours-sunelia.html"
+   "lien": "https://www.topachat.com/p/content/concours-noel?utm_source=agence-reflexemedia"
   },
   {
-   "id": "c49e9bec3d",
-   "organisateur": "lahalle.com",
+   "id": "d7c33e0294",
+   "organisateur": "keymeximmo.fr",
    "lot": "",
    "valeur_max": 0,
-   "fin": "2026-12-20",
-   "jours_restants": 0,
+   "fin": "2026-12-23",
+   "jours_restants": 2,
    "mecaniques": [
-    "Instants Gagnants",
-    "Fréquence quotidienne"
+    "Tirage au sort",
+    "Fréquence quotidienne",
+    "Calendrier de l'Avent"
    ],
-   "principe": "Laissez vos coordonnées + Instants Gagnants. Vous pouvez jouer tous les jours.",
+   "principe": "Calendrier de l'Avent. Laissez vos coordonnées + 1 question. Tirage au sort entre tous ceux ayant répondu correctement aux 23 questions",
    "reponses": [],
    "departement": "",
-   "frequence": "tous les jours",
-   "lien": "https://www.ledemondujeu.com/jeux-concours-lahalle.com.html"
-  },
-  {
-   "id": "5366f5a169",
-   "organisateur": "label-calix.fr",
-   "lot": "",
-   "valeur_max": 0,
-   "fin": "2026-12-20",
-   "jours_restants": 0,
-   "mecaniques": [
-    "Instants Gagnants",
-    "Fréquence quotidienne"
-   ],
-   "principe": "Laissez vos coordonnées + Instants Gagnants. Vous pouvez jouer tous les jours.",
-   "reponses": [],
-   "departement": "",
-   "frequence": "tous les jours",
-   "lien": "https://www.ledemondujeu.com/jeux-concours-label-calix.fr.html"
+   "frequence": "",
+   "lien": "https://www.ledemondujeu.com/jeux-concours-keymeximmo.fr.html"
   }
  ]
 }

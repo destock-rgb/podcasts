@@ -11,7 +11,7 @@ On termine notre journal comme on le commence souvent : avec une bonne nouvelle 
 
 ## Le reporter
 
-Bonjour. Chaque année, il y a des milliers de jeux concours en France. La grande majorité sont gratuits : on laisse ses coordonnées, on répond à une ou deux questions, et le hasard fait le reste. On en a sélectionné **4** pour vous cette semaine.
+Bonjour. Chaque année, il y a des milliers de jeux concours en France. La grande majorité sont gratuits : on laisse ses coordonnées, on répond à une ou deux questions, et le hasard fait le reste. On en a sélectionné **3** pour vous cette semaine.
 
 **1. fransat.fr — 1 000 €**
 
@@ -19,23 +19,17 @@ Bonjour. Chaque année, il y a des milliers de jeux concours en France. La grand
 
 Ça se termine le 24 décembre. Le règlement est en ligne, et le lien est dans la description.
 
-**2. sunelia — 1 000 €**
-
-1 séjour d'une semaine pour 4 personnes en 2027 dans l'un des 3 campings Sunêlia au choix (1000€)
-
-Ça se termine le 20 décembre. Le règlement est en ligne, et le lien est dans la description.
-
-**3. lahalle.com — 0 €**
+**2. topachat.com — 0 €**
 
 
 
-Ça se termine le 20 décembre. Le règlement est en ligne, et le lien est dans la description.
+Ça se termine le 21 décembre. Le règlement est en ligne, et le lien est dans la description.
 
-**4. label-calix.fr — 0 €**
+**3. keymeximmo.fr — 0 €**
 
 
 
-Ça se termine le 20 décembre. Le règlement est en ligne, et le lien est dans la description.
+Ça se termine le 23 décembre. Le règlement est en ligne, et le lien est dans la description.
 
 Et puis, il y a ceux qu'on rejoue tous les jours. C'est là que le calcul devient intéressant : un jeu à 500 euros qu'on peut tenter chaque jour de la semaine vaut souvent mieux qu'un tirage unique à 200 euros. C'est tout l'objet de notre tableau de suivi : il trie par valeur réelle et par échéance, et il vous dit ce que vous n'avez pas encore tenté.
 
