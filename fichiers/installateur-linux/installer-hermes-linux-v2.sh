@@ -100,7 +100,30 @@ SRC="$TMPD"
 [ -f "$HERMES_HOME/config.yaml" ] && cp "$HERMES_HOME/config.yaml" "$HERMES_HOME/config.yaml.avant-linux"
 cp "$SRC/config.yaml" "$HERMES_HOME/config.yaml" 2>/dev/null && ok "config.yaml a la racine"
 [ -f "$HERMES_HOME/.env" ] && cp "$HERMES_HOME/.env" "$HERMES_HOME/.env.avant-linux"
-cp "$SRC/.env" "$HERMES_HOME/.env" 2>/dev/null && ok ".env a la racine"
+# Le paquet profil ne contient AUCUN secret : la cle API se saisit ici, sur ce poste.
+if [ -f "$SRC/.env.exemple" ]; then
+  cp "$SRC/.env.exemple" "$HERMES_HOME/.env"
+  echo
+  echo "  ------------------------------------------------------------"
+  echo "  Cle API Ollama Cloud — necessaire pour le modele cloud."
+  echo "  Creation : Ollama Cloud > API Keys > Nouvelle cle."
+  echo "  Elle n'est stockee que dans ce .env local, jamais dans un depot."
+  echo "  (Entree pour passer, le modele local fonctionnera quand meme.)"
+  echo "  ------------------------------------------------------------"
+  read -r -s CLE_API
+  echo
+  if [ -n "$CLE_API" ]; then
+    if grep -q '^OLLAMA_API_KEY=' "$HERMES_HOME/.env" 2>/dev/null; then
+      sed -i "s|^OLLAMA_API_KEY=.*|OLLAMA_API_KEY=$CLE_API|" "$HERMES_HOME/.env"
+    else
+      printf 'OLLAMA_API_KEY=%s\n' "$CLE_API" >> "$HERMES_HOME/.env"
+    fi
+    ok "Cle API enregistree dans .env ✓"
+  else
+    avert "Aucune cle saisie : seul le modele local sera disponible."
+  fi
+  ok ".env cree a la racine ✓"
+fi
 mkdir -p "$HERMES_HOME/skills"
 cp -r "$SRC/skills/." "$HERMES_HOME/skills/" 2>/dev/null && ok "competences deployees"
 [ -d "$SRC/memories" ] && cp -r "$SRC/memories/." "$HERMES_HOME/memories/" 2>/dev/null && ok "memoires deployees"
