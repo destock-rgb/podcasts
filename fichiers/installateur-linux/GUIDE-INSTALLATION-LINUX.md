@@ -7,6 +7,50 @@
 > Documents, Téléchargements, Tout le PC → un disque externe).
 > Windows 7 n'est plus soutenu depuis janvier 2020 : c'est l'occasion de repartir proprement.
 
+
+---
+
+## 0. Si vous préférez Linux Mint (déjà sur votre clé USB) ✓✓
+
+**Oui, Mint convient parfaitement** ✓✓ — c'est Ubuntu + Cinnamon ✓, donc :
+- le même installeur Hermes fonctionne **tel quel** ✓✓ (il est écrit pour Mint/Ubuntu/Debian ✓✓) ;
+- `apt`, `systemd`, Ollama ✓, la voix ✓ : tout est identique ✓✓.
+
+### ⚠️ Le point important : ne restez pas en clé USB « live » ✗✗✗
+
+Une clé USB **live** (même « persistante ») **efface tout au redémarrage** ✗✗ :
+le profil Hermes ✗, le modèle local (2 Go ✗) ✗, le service systemd ✗ — **tout est perdu** ✗✗✗.
+
+→ **Installez Mint sur le disque dur** ✓✓ (depuis la clé, en session live ✓ :
+clic droit sur le bureau → **« Installer vers le disque »** ✓ — ou le lanceur **« Install to Disk »** ✓✓).
+- **Disque interne (SSD)** ✓✓ : le plus rapide ✓ et le plus fiable ✓✓ — **mon conseil** ✓✓
+- **Clé USB** ✓ : possible ✓✓ (installez Mint **sur** la clé ✓) — mais plus lent ✓ et le SSD est préférable ✓✓
+
+*Gardez la clé USB pour la dépannage ✓ (elle vous sauvera si l'installation tourne mal ✓✓).*
+
+### Mint : les版本的 à vérifier ✓
+
+| Version de Mint | Base | Conseil |
+|---|---|---|
+| **Mint 22.x** ✓✓ | Ubuntu 24.04 ✓✓ | **parfait** ✓ — c'est celui-là que je conseille ✓ |
+| Mint 21.x ✓ | Ubuntu 22.04 ✓ | correct ✓ (fin de support en 2027 ✓) |
+| Mint 20.x ✗ | Ubuntu 20.04 ✗ | **obsolète** ✗ (support terminé en avril 2025 ✗) → téléchargez Mint 22 ✓✓ |
+
+Vérifiez dans *Menu → Mint Update* ✓✓ ou `lsb_release -a` ✓.
+
+### Le confort de lecture sous Mint (Cinnamon) ✓✓
+
+- **Texte plus grand** ✓ : *Paramètres → Accessibilité → Texte grand* ✓ (ou *Thème → Taille des icônes* ✓)
+- **Échelle 175 %** ✓✓ : *Paramètres → Affichage → Échelle* ✓✓ → choisissez **175 %** ✓✓
+  → c'est exactement votre réglage Windows ✓✓ (GNOME ne propose pas 175 % ✗✓)
+- *Paramètres → Effets → Interface → Espacement des icônes* ✓ (plus aéré ✓)
+
+### La commande d'installation (identique) ✓✓
+
+```bash
+curl -fsSL https://destock-rgb.github.io/podcasts/fichiers/installateur-linux/installer-hermes-linux-v2.sh | bash
+```
+
 ---
 
 ## 1. Quelle version de Linux ?
