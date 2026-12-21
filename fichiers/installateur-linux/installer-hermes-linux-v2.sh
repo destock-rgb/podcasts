@@ -30,11 +30,10 @@ BASE_URL="${HERMES_BASE_URL:-https://destock-rgb.github.io/podcasts}"
 SURL="$BASE_URL/fichiers/installateur-linux"
 
 G="\033[32m"; R="\033[31m"; J="\033[33m"; N="\033[0m"
-ok() {  echo -e "${G}  [OK]${N} $*"; }
-err() { echo -e "${R}  [ERREUR]${N} $*"; }
-avert() {echo -e "${J}  [ATTENTION]${N} $*"; }
-info() {echo -e "  $*"; }
-
+ok() {  echo -e "${G}  [OK]${N} $*" ; }
+err() { echo -e "${R}  [ERREUR]${N} $*" ; }
+avert() { echo -e "${J}  [ATTENTION]${N} $*" ; }
+info() { echo -e "  $*" ; }
 echo "=============================================================="
 echo "  Hermes Agent — installation Linux"
 echo "  profil : $NOM_PROFIL   |   modele local : $MODELE_LOCAL"
@@ -95,7 +94,7 @@ ok "Hermes : $(command -v hermes)"
 HERMES_HOME="${HERMES_HOME:-$HOME/.hermes}"
 PROFIL="$HERMES_HOME/profiles/$NOM_PROFIL"
 mkdir -p "$HERMES_HOME/profiles" "$PROFIL"
-tar xzf "$PAQUET" -C "$TMPD" || { err "Extraction du profil impossible."; exit 1; }
+tar xzf "$PAQUET" -C "$TMPD" || { err "Extraction du profil impossible."; exit 1 ; }
 SRC="$TMPD"
 
 [ -f "$HERMES_HOME/config.yaml" ] && cp "$HERMES_HOME/config.yaml" "$HERMES_HOME/config.yaml.avant-linux"

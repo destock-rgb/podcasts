@@ -19,12 +19,11 @@ else
   G=""; R=""; Y=""; C=""; B=""; N=""
 fi
 
-step() { echo; echo "${B}=== $1 ===${N}"; }
-ok()   { echo "  ${G}[OK]${N} $1"; }
-warn() { echo "  ${Y}[!]${N} $1"; }
-err()  { echo "  ${R}[KO]${N} $1"; }
-info() { echo "  ${C}->${N} $1"; }
-
+step() { echo; echo "${B}=== $1 ===${N}" ; }
+ok()   { echo "  ${G}[OK]${N} $1" ; }
+warn() { echo "  ${Y}[!]${N} $1" ; }
+err()  { echo "  ${R}[KO]${N} $1" ; }
+info() { echo "  ${C}->${N} $1" ; }
 HERMES_HOME="${HERMES_HOME:-$HOME/.hermes}"
 PROFIL="$HERMES_HOME/profiles/med"
 NOM_PROFIL="med"
@@ -64,7 +63,7 @@ else
   SCRIPT_TMP="$(mktemp)"
   if curl -fsSL -o "$SCRIPT_TMP" https://hermes-agent.nousresearch.com/install.sh; then
     ok "Script d'installation telecharge."
-    bash "$SCRIPT_TMP" && ok "Installation terminee." || { err "L'installation a echoue."; rm -f "$SCRIPT_TMP"; exit 1; }
+    bash "$SCRIPT_TMP" && ok "Installation terminee." || { err "L'installation a echoue."; rm -f "$SCRIPT_TMP"; exit 1 ; }
     rm -f "$SCRIPT_TMP"
   else
     err "Telechargement du script impossible. Verifiez la connexion internet."
@@ -76,11 +75,11 @@ export PATH="$HOME/.local/bin:$PATH"
 # =====================================================================
 step "3/8  Depose du profil"
 # =====================================================================
-[ -f "$PAQUET" ] || { err "Paquet introuvable : $PAQUET"; exit 1; }
+[ -f "$PAQUET" ] || { err "Paquet introuvable : $PAQUET"; exit 1 ; }
 ok "Paquet trouve."
 
 TMP="$(mktemp -d)"
-tar xzf "$PAQUET" -C "$TMP" || { err "Extraction impossible."; exit 1; }
+tar xzf "$PAQUET" -C "$TMP" || { err "Extraction impossible."; exit 1 ; }
 SRC="$TMP/profil-hermes-linux"
 [ -d "$SRC" ] || SRC="$TMP"
 
