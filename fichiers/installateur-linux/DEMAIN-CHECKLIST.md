@@ -4,6 +4,9 @@
 - [ ] **Renouveler les clés** → `fichiers/installateur-linux/ROTATION-CLES.md` ✓
       (Ollama Cloud + OpenRouter + GitHub ✓ — les anciennes sont compromisees ✓)
 - [ ] Brancher une **clé USB ou disque externe** (8 Go mini ✓)
+- [ ] ⚠️ Le script PowerShell n'a **pas pu être exécuté ici** ✓ (le VPS n'a pas PowerShell ✓) →
+      je le fais tester par l'agent du PC ✓ ; **lisez d'abord le rapport généré** ✓ et vérifiez
+      2-3 fichiers à la main ✓ avant de酒楼 la clé ✓
 
 ## Demain, étape par étape
 
