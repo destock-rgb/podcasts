@@ -32,7 +32,7 @@ SURL="$BASE_URL/fichiers/installateur-linux"
 G="\033[32m"; R="\033[31m"; J="\033[33m"; N="\033[0m"
 ok(){  echo -e "${G}  [OK]${N} $*"; }
 err(){ echo -e "${R}  [ERREUR]${N} $*"; }
-warn(){echo -e "${J}  [ATTENTION]${N} $*"; }
+avert(){echo -e "${J}  [ATTENTION]${N} $*"; }
 info(){echo -e "  $*"; }
 
 echo "=============================================================="
@@ -47,7 +47,7 @@ for c in curl tar git python3 sha256sum systemctl; do
   command -v "$c" >/dev/null 2>&1 || MANQUE="$MANQUE $c"
 done
 if [ -n "$MANQUE" ]; then
-  warn "Il manque :$MANQUE"
+  avert "Il manque :$MANQUE"
   info "Installation :  sudo apt update && sudo apt install -y curl tar git python3"
   exit 1
 fi
@@ -69,7 +69,7 @@ if curl -fsSL -o "$PAQUET" "$SURL/profil-hermes-linux.tar.gz"; then
       err "SHA-256 DIFFERENT — paquet corrompu, on continue quand meme."
     fi
   else
-    warn "Reference SHA-256 introuvable : verification impossible."
+    avert "Reference SHA-256 introuvable : verification impossible."
   fi
 else
   err "Paquet profil introuvable ($SURL). Verifiez le reseau."
@@ -113,13 +113,13 @@ if "$PYBIN" -m pip --version >/dev/null 2>&1; then
       edge-tts==7.3.1 hermes-memory concurrent-log-handler 2>&1 | tail -2
   ok "Modules installes (edge-tts 7.3.1, memoire, logs)."
 else
-  warn "pip absent : Hermes installera les modules si besoin (hermes pm install edge-tts)."
+  avert "pip absent : Hermes installera les modules si besoin (hermes pm install edge-tts)."
 fi
 
 # le piege du 401 : le fournisseur local "ollama" ne transmet pas la cle
 if grep -qE '^\s+provider:\s*ollama\s*$' "$HERMES_HOME/config.yaml" 2>/dev/null; then
   err "config.yaml : provider: ollama (fournisseur LOCAL) -> HTTP 401."
-  warn "Corrigez en : provider: ollama-cloud"
+  avert "Corrigez en : provider: ollama-cloud"
   sed -i 's/^\(\s*provider:\s*\)ollama\s*$/\1ollama-cloud/' "$HERMES_HOME/config.yaml"
 fi
 
@@ -131,7 +131,7 @@ else
   if curl -fsSL https://ollama.com/install.sh | sh >/dev/null 2>&1; then
     ok "Ollama installe."
   else
-    warn "Installation d'Ollama impossible :/modele local indisponible."
+    avert "Installation d'Ollama impossible :/modele local indisponible."
   fi
 fi
 if command -v ollama >/dev/null 2>&1; then
