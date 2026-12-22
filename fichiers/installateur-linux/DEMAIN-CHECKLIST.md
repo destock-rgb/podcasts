@@ -1,8 +1,25 @@
 # Demain — la checklist en une page
 
-## La veille (aujourd'hui, 5 minutes)
-- [ ] **Renouveler les clés** → `fichiers/installateur-linux/ROTATION-CLES.md` ✓
-      (Ollama Cloud + OpenRouter + GitHub ✓ — les anciennes sont compromisees ✓)
+## La veille (aujourd'hui, 5 minutes) — ⚠️ version prudente
+
+> **On ne révoque RIEN aujourd'hui** ✓✓ : la clé actuelle fait tourner le VPS ✓✓.
+> On la **plafonne**, et on renouvellera pendant la séance du portable ✓✓.
+
+- [ ] **Plafonner la clé OpenRouter actuelle à 5 $** ✓✓
+      → https://openrouter.ai/settings/keys ✓ → votre clé → *Add a limit* ✓ → **5 $** ✓
+      *Pourquoi* ✓ : elle est dans l'historique du dépôt ✓✓ → le pire est plafonné ✓✓
+- [ ] **Ne révoquez rien** ✓✓ (ni OpenRouter ✓, ni Ollama Cloud ✓, ni GitHub ✓)
+- [ ] Brancher une **clé USB ou disque externe** (8 Go mini ✓)
+- [ ] ⚠️ Le script PowerShell n'a **pas pu être exécuté ici** ✓ (le VPS n'a pas PowerShell ✓) →
+      je le fais tester par l'agent du PC ✓ ; **lisez d'abord le rapport généré** ✓ et vérifiez
+      2-3 fichiers à la main ✓ avant deformatter la clé ✓
+
+### Et pendant la séance du portable ✓✓
+- [ ] La clé OpenRouter **se saisit à l'installation** ✓✓ (elle ne transite par aucun fichier ✓✓)
+- [ ] Elle va aussi dans le `.env` du VPS ✓ — **posée par vous** ✓ dans le terminal ✓✓
+      (`/data/profiles/med/.env` ✓, ligne `OPENROUTER_API_KEY=*** ✓)
+- [ ] **Ensuite seulement** ✓ : révoquer l'ancienne ✓✓
+- [ ] Plus tard ✓ : Ollama Cloud ✓ et GitHub ✓, même schéma ✓✓
 - [ ] Brancher une **clé USB ou disque externe** (8 Go mini ✓)
 - [ ] ⚠️ Le script PowerShell n'a **pas pu être exécuté ici** ✓ (le VPS n'a pas PowerShell ✓) →
       je le fais tester par l'agent du PC ✓ ; **lisez d'abord le rapport généré** ✓ et vérifiez
