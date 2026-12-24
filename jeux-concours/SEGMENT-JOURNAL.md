@@ -11,7 +11,7 @@ On termine notre journal comme on le commence souvent : avec une bonne nouvelle 
 
 ## Le reporter
 
-Bonjour. Chaque année, il y a des milliers de jeux concours en France. La grande majorité sont gratuits : on laisse ses coordonnées, on répond à une ou deux questions, et le hasard fait le reste. On en a sélectionné **4** pour vous cette semaine.
+Bonjour. Chaque année, il y a des milliers de jeux concours en France. La grande majorité sont gratuits : on laisse ses coordonnées, on répond à une ou deux questions, et le hasard fait le reste. On en a sélectionné **3** pour vous cette semaine.
 
 **1. fransat.fr — 1 000 €**
 
@@ -19,19 +19,13 @@ Bonjour. Chaque année, il y a des milliers de jeux concours en France. La grand
 
 Ça se termine le 24 décembre. Le règlement est en ligne, et le lien est dans la description.
 
-**2. asse.fr — 640 €**
+**2. normal.fr — 0 €**
 
-1 week-end de 3 jours pour 2 dans un village vacances Miléade (640€) 1 lot de 2 pass VIP pour le match ASSE/Pau (500€) 1 lampe d'extérieur Desjoyaux (256€) 1 séance photo au stade Geoffroy-G
+
 
 Ça se termine le 24 décembre. Le règlement est en ligne, et le lien est dans la description.
 
-**3. keymeximmo.fr — 0 €**
-
-
-
-Ça se termine le 23 décembre. Le règlement est en ligne, et le lien est dans la description.
-
-**4. normal.fr — 0 €**
+**3. illicado.com — 0 €**
 
 
 
