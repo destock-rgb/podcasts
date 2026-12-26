@@ -1,47 +1,51 @@
 {
- "genere_le": "2026-12-25",
+ "genere_le": "2026-12-26",
  "jeux": [
   {
-   "id": "bf406b39e4",
-   "organisateur": "vulcania.com",
+   "id": "7c45570949",
+   "organisateur": "purina.fr",
    "lot": "",
    "valeur_max": 0,
-   "fin": "2026-12-25",
-   "jours_restants": 0,
+   "fin": "2026-12-27",
+   "jours_restants": 1,
    "mecaniques": [
     "Instants Gagnants",
-    "Fréquence quotidienne",
-    "Calendrier de l'Avent"
+    "Fréquence quotidienne"
    ],
-   "principe": "Calendrier de l'Avent. Laissez vos coordonnées + 2 questions + Instants Gagnants. Vous pouvez jouer tous les jours.",
-   "reponses": [
-    {
-     "n": 1,
-     "r": "01/12>Ses 25 ans"
-    }
-   ],
-   "departement": "",
-   "frequence": "tous les jours",
-   "lien": "https://www.ledemondujeu.com/jeux-concours-vulcania.com.html"
-  },
-  {
-   "id": "410e4e3b18",
-   "organisateur": "etatpur.fr",
-   "lot": "25 routines de soins visage État Pur (54 à 63€)",
-   "valeur_max": 63,
-   "fin": "2026-12-25",
-   "jours_restants": 0,
-   "mecaniques": [
-    "Tirage au sort",
-    "Instants Gagnants",
-    "Fréquence quotidienne",
-    "Calendrier de l'Avent"
-   ],
-   "principe": "Calendrier de l'Avent. Laissez vos coordonnées + Tirage au sort. Vous pouvez jouer tous les jours.",
+   "principe": "Laissez vos coordonnées + Instants Gagnants. Vous pouvez jouer tous les jours.",
    "reponses": [],
    "departement": "",
    "frequence": "tous les jours",
-   "lien": "https://www.etatpur.fr/?utm_source=agence-reflexemedia"
+   "lien": "https://www.ledemondujeu.com/jeux-concours-purina.fr.html"
+  },
+  {
+   "id": "6751a7cb55",
+   "organisateur": "culturopoing.com",
+   "lot": "",
+   "valeur_max": 0,
+   "fin": "2026-12-26",
+   "jours_restants": 0,
+   "mecaniques": [
+    "Tirage au sort"
+   ],
+   "principe": "Laissez vos coordonnées + 3 questions + 1 question subsidiaire",
+   "reponses": [
+    {
+     "n": 1,
+     "r": "Sam Rockwell"
+    },
+    {
+     "n": 2,
+     "r": "Merlin l'Enchanteur"
+    },
+    {
+     "n": 3,
+     "r": "Quentin Tarantino Estimation> entre 1000 et 2000 participants [chiffre basé sur 2 estimations gagnantes]"
+    }
+   ],
+   "departement": "",
+   "frequence": "",
+   "lien": "https://www.ledemondujeu.com/jeux-concours-culturopoing.com.html"
   }
  ]
 }

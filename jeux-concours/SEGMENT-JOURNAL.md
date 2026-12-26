@@ -13,19 +13,19 @@ On termine notre journal comme on le commence souvent : avec une bonne nouvelle 
 
 Bonjour. Chaque année, il y a des milliers de jeux concours en France. La grande majorité sont gratuits : on laisse ses coordonnées, on répond à une ou deux questions, et le hasard fait le reste. On en a sélectionné **2** pour vous cette semaine.
 
-**1. etatpur.fr — 63 €**
-
-25 routines de soins visage État Pur (54 à 63€)
-
-Ça se termine le 25 décembre. Le règlement est en ligne, et le lien est dans la description.
-
-**2. vulcania.com — 0 €**
+**1. purina.fr — 0 €**
 
 
 
-Ça se termine le 25 décembre. Le règlement est en ligne, et le lien est dans la description.
+Ça se termine le 27 décembre. Le règlement est en ligne, et le lien est dans la description.
 
-Et pour ceux qui ont une question à laquelle il faut répondre : les réponses sont déjà connues — question 1 : 01/12>Ses 25 ans.
+**2. culturopoing.com — 0 €**
+
+
+
+Ça se termine le 26 décembre. Le règlement est en ligne, et le lien est dans la description.
+
+Et pour ceux qui ont une question à laquelle il faut répondre : les réponses sont déjà connues — question 1 : Sam Rockwell ; question 2 : Merlin l'Enchanteur ; question 3 : Quentin Tarantino Estimation> entre 1000 et 2000 participants [chiffre basé sur 2 estimations gagnantes].
 
 Et puis, il y a ceux qu'on rejoue tous les jours. C'est là que le calcul devient intéressant : un jeu à 500 euros qu'on peut tenter chaque jour de la semaine vaut souvent mieux qu'un tirage unique à 200 euros. C'est tout l'objet de notre tableau de suivi : il trie par valeur réelle et par échéance, et il vous dit ce que vous n'avez pas encore tenté.
 
